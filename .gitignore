@@ -1,0 +1,28 @@
+# Restricted clinical data and calibration objects: never commit
+private/
+data/
+*.rds
+*.RDS
+*.rda
+*.RData
+*.parquet
+*.sqlite
+*.db
+*.key
+*.pem
+.env
+.Renviron
+
+# Local R sessions, checks, new simulation outputs
+.Rhistory
+.Ruserdata
+.Rproj.user/
+reproduced/
+*.log
+*.tmp
+*.lock
+.DS_Store
+Thumbs.db
+
+# Public archived summary CSVs under results/ are intentionally versioned.
+# Never commit patient-level MIMIC-IV CSV exports.
