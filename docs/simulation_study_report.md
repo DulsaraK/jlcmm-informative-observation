@@ -180,7 +180,7 @@ Relative bias was expressed as a percentage of the absolute generating value. Em
 
 ARI was used to assess overall agreement between generating and fitted class assignments. Rare-class prevalence distortion was evaluated separately, as overall classification agreement and accurate estimation of subgroup prevalence represent distinct aspects of model performance.
 
-The full numerical results, including MCSEs, are provided in [Table 4](#7-selected-findings) and [`results/summary/ademp_performance_table.csv`](../results/summary/ademp_performance_table.csv). The archived performance measures were independently verified using [`scripts/reproduce_ademp_public.R`](../scripts/reproduce_ademp_public.R).
+The full numerical results, including MCSEs, are provided in [Table 4](#7-main-simulation-results) and [`results/summary/ademp_performance_table.csv`](../results/summary/ademp_performance_table.csv). The archived performance measures were independently verified using [`scripts/reproduce_ademp_public.R`](../scripts/reproduce_ademp_public.R).
 
 ## 6. Reproducibility and software
 
@@ -251,6 +251,18 @@ At n = 500, additional sensitivity analyses were conducted with stronger outcome
 Marginal HbA1c slope bias increased from +0.00209 percentage points/year at φ = 0.30 to +0.00460 at φ = 0.60 and +0.00947 at φ = 1.00. Conditional mean ARI values were 0.695, 0.620, and 0.681, respectively, indicating no consistent trend in overall class recovery.
 
 Rare-class prevalence-distortion rates decreased from 40.6% to 31.9% and 18.5%, respectively. These comparisons were interpreted with consideration of Monte Carlo uncertainty and differences in the numbers of retained fits.
+
+**Table 5. JLCMM performance under increasing outcome-dependent HbA1c observation at n = 500.**
+
+Performance estimates are presented with Monte Carlo standard errors (MCSEs) in parentheses.
+
+| Outcome dependence (φ) | Replications | Fit success % (MCSE) | Valid fits | Marginal slope bias (MCSE) | Mean ARI (MCSE) | Rare-class distortion % (MCSE) |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0.30 (main S3) | 120 | 88.3 (2.9) | 63 | +0.00209 (0.00150) | 0.695 (0.027) | 40.6 (4.8) |
+| 0.60 | 60 | 78.3 (5.3) | 32 | +0.00460 (0.00227) | 0.620 (0.048) | 31.9 (6.8) |
+| 1.00 | 60 | 90.0 (3.9) | 44 | +0.00947 (0.00166) | 0.681 (0.033) | 18.5 (5.3) |
+
+*Note:* All settings used n = 500 and the S3 mortality mechanism. Overall fit success was calculated across all generated datasets. Marginal slope bias (HbA1c percentage points/year) and mean ARI were calculated among converged, unflagged fits; rare-class prevalence distortion was calculated among all converged fits. MCSEs for percentage measures are expressed in percentage points. Comparisons were descriptive and account for differences in the numbers of replications and retained fits.
 
 The sensitivity results are available as replicate-level CSVs in [`results/replicates/sensitivity/`](../results/replicates/sensitivity/). They are separate from the 16 main settings reproduced by the public verification script.
 
