@@ -3,6 +3,7 @@ message: "If you reference this research, please cite it as below."
 authors:
   - family-names: "Kahapolage"
     given-names: "Dulsara"
+    orcid: "https://orcid.org/0009-0009-7329-3733"
 title: "Joint Latent Class Mixed Models under Observation-Intensity Missing Not at Random: A Simulation Study"
 url: "https://github.com/DulsaraK/jlcmm-informative-observation"
 type: software
