@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you reference this research, please cite it as below."
+authors:
+  - family-names: "Kahapolage"
+    given-names: "Dulsara"
+title: "Joint Latent Class Mixed Models under Observation-Intensity Missing Not at Random: A Simulation Study"
+url: "https://github.com/DulsaraK/jlcmm-informative-observation"
+type: software
